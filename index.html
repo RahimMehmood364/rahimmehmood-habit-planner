@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Habit Planner | Rahim Mehmood</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#home">Habit Planner</a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#add">Add habit</a>
+      <a href="#daily">Daily tracking</a>
+      <a href="#weekly">Weekly progress</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <p class="eyebrow">Daily routine tracker</p>
+      <h1>Habit Planner</h1>
+      <p>Plan your habits, tick off each day and see your progress over time.</p>
+      <p id="date" class="date"></p>
+    </section>
+    <section class="panel" id="add">
+      <h2>Add a habit</h2>
+      <form id="habit-form">
+        <label for="habit-name">Habit name</label>
+        <div class="form-row">
+          <input id="habit-name" maxlength="80" placeholder="e.g. Read for 20 minutes" required>
+          <button type="submit">Add habit</button>
+        </div>
+      </form>
+      <p id="message" class="message" role="status"></p>
+    </section>
+    <section class="panel" id="daily">
+      <h2>Daily tracking</h2>
+      <p class="muted">Tick a habit when you complete it today.</p>
+      <ul id="habit-list" class="habit-list"></ul>
+    </section>
+    <section class="panel" id="weekly">
+      <h2>Weekly progress</h2>
+      <p id="weekly-summary" class="muted"></p>
+      <progress id="weekly-bar" max="100" value="0" aria-label="Weekly completion"></progress>
+      <ul id="week-days" class="week-days"></ul>
+    </section>
+  </main>
+  <footer>Rahim Mehmood · LHPK4018 Computing Practice</footer>
+</body>
+</html>
